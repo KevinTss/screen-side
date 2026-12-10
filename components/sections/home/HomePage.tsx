@@ -77,17 +77,18 @@ const HomePage = () => (
     <NowSection id="now">
       <SectionEyebrow>Now</SectionEyebrow>
       <NowContent>
-        <NowTitle>Product at Atlassian.</NowTitle>
+        <NowTitle>Building a new product at Atlassian.</NowTitle>
         <NowDescription>
-          Shaping the Feedback App on top of Jira Product Discovery, connecting
-          customer insight, product decisions and delivery.
+          Part of the new Atlassian Product Collection, which brings customer
+          insights, prioritization and delivery together so product teams can
+          make better decisions in the AI era.
         </NowDescription>
         <NowLink
-          href="https://www.atlassian.com/software/jira/product-discovery"
+          href="https://www.atlassian.com/collections/product"
           target="_blank"
           rel="noreferrer"
         >
-          Jira Product Discovery <span aria-hidden="true">↗</span>
+          Learn more <span aria-hidden="true">↗</span>
         </NowLink>
       </NowContent>
     </NowSection>
@@ -170,7 +171,10 @@ const Page = styled.div`
 
 const Hero = styled.section`
   position: relative;
-
+  display: flex;
+  align-items: center;
+  min-height: 70vh;
+  min-height: 70svh;
   overflow: hidden;
   border-bottom: 1px solid #e9e8ea;
   background: #ffffff;
@@ -200,7 +204,7 @@ const HeroInner = styled.div`
   width: calc(100% - 64px);
   max-width: 760px;
   margin: 0 auto;
-  padding: 120px 0 112px;
+  padding: 96px 0;
   text-align: center;
 
   @media only screen and (max-width: 760px) {
