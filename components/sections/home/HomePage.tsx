@@ -4,9 +4,9 @@ const projects = [
   {
     name: "Atlassian",
     image: "/projects/atlassian.webp",
-    kind: "Senior Forward Deployed Engineer · 2025 – now",
+    kind: "Product Manager · 2025 – now",
     description:
-      "Building the new Feedback App on top of Jira Product Discovery, so teams can gather and act on feedback inside the Atlassian suite.",
+      "Working on the Feedback App on top of Jira Product Discovery, so teams can gather and act on feedback inside the Atlassian suite. Joined as Solution Engineer, then Forward Deployed Engineer.",
     tone: "blue",
   },
   {
@@ -68,7 +68,7 @@ const HomePage = () => (
         </HeroTitle>
         <HeroIntro>
           I help product folks shape better products. I&apos;m a{" "}
-          <a href="#now">Forward Deployed Engineer at Atlassian</a>, was a{" "}
+          <a href="#now">Product Manager at Atlassian</a>, was a{" "}
           <a href="#projects">founding engineer at Cycle</a>, and have been
           building for the web for over ten years from Lyon.
         </HeroIntro>
@@ -78,10 +78,10 @@ const HomePage = () => (
     <NowSection id="now">
       <SectionEyebrow>Now</SectionEyebrow>
       <NowContent>
-        <NowTitle>Senior Forward Deployed Engineer at Atlassian.</NowTitle>
+        <NowTitle>Product Manager at Atlassian.</NowTitle>
         <NowDescription>
-          Building the new Feedback App on top of Jira Product Discovery, and
-          working directly with strategic customers to drive adoption.
+          Shaping the Feedback App on top of Jira Product Discovery, connecting
+          customer insight, product decisions and delivery.
         </NowDescription>
         <NowLink
           href="https://www.atlassian.com/software/jira/product-discovery"
