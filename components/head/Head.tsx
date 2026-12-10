@@ -3,9 +3,9 @@ import SchemaOrg from "./schema-org"
 
 const websiteName = "ScreenSide"
 const baseUrl = "https://screenside.be"
-const title = `ScreenSide — Kevin Tassi’s digital practice`
+const title = `Kevin Tassi · ScreenSide`
 const description =
-  "Projects and notes from Kevin Tassi, working across code, product and entrepreneurship."
+  "Builder at heart. Kevin Tassi turns ideas into products, as an engineer, a founder and a product person."
 const facebookAppID = "1245595732188922"
 
 const Head = () => (
