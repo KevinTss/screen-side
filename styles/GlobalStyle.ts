@@ -9,21 +9,30 @@ export const GlobalStyle = createGlobalStyle`
     font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   }
 
-  html,
-  body,
-  #__next {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    flex-direction: column;
-    flex-shrink: 0;
-    flex-basis: auto;
-    overflow-x: hidden;
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
   }
 
   body {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: clip;
     background-color: #ffffff;
     color: #282a30;
+  }
+
+  #__next {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  img {
+    max-width: 100%;
   }
 
   ::selection {

@@ -29,7 +29,9 @@ export const CVButton = styled.button`
   font-size: 13px;
   font-weight: 500;
   cursor: pointer;
-  transition: border-color 160ms ease, color 160ms ease;
+  transition:
+    border-color 160ms ease,
+    color 160ms ease;
 
   &:hover {
     border-color: #c9c8cc;

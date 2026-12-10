@@ -1,10 +1,16 @@
-<p align="center">
-  <a href="https://screeside.be">
-    <img alt="Screen Side Logo" src="https://screenside.be/logo.jpg" width="60" />
-  </a>
-</p>
+# ScreenSide
 
-# Screen Side
+Personal website of Kevin Tassi, served at [screenside.be](https://screenside.be).
 
-Screen Side help people to develop webiste of application. Here is the open-source website of the company.
-Feel free to reuse whatever you need.
+Built with Next.js (pages router), React and styled-components, and deployed on Vercel.
+
+## Develop
+
+```bash
+npm install
+npm run dev     # http://localhost:3000
+npm run lint
+npm run build
+```
+
+Project images live in `public/projects/` and the portrait in `public/kevin.webp`. Brand assets are in `public/brand/`.

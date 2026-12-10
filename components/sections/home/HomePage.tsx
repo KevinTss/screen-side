@@ -1,3 +1,4 @@
+import Image from "next/image"
 import styled, { keyframes } from "styled-components"
 
 const projects = [
@@ -57,8 +58,14 @@ const HomePage = () => (
       <HeroGlow />
       <HeroInner>
         <Portrait>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/kevin.webp" alt="Kevin Tassi" width={640} height={800} />
+          <Image
+            src="/kevin.webp"
+            alt="Kevin Tassi"
+            width={640}
+            height={800}
+            sizes="128px"
+            priority
+          />
         </Portrait>
         <HeroTitle>
           Hi, I&apos;m Kevin{" "}
@@ -108,11 +115,14 @@ const HomePage = () => (
                 <WindowTitle>{project.name.toLowerCase()}</WindowTitle>
               </WindowBar>
               {project.image ? (
-                <ProjectImage
-                  src={project.image}
-                  alt={`${project.name} screenshot`}
-                  loading="lazy"
-                />
+                <ProjectImage>
+                  <Image
+                    src={project.image}
+                    alt={`${project.name} screenshot`}
+                    fill
+                    sizes="(max-width: 760px) 100vw, 580px"
+                  />
+                </ProjectImage>
               ) : (
                 <ProjectPlaceholder>Image coming soon</ProjectPlaceholder>
               )}
@@ -155,7 +165,8 @@ const HomePage = () => (
 const Page = styled.div`
   min-height: 100%;
   overflow: hidden;
-  background: radial-gradient(
+  background:
+    radial-gradient(
       circle at 78% 0%,
       rgba(112, 112, 255, 0.05),
       transparent 30%
@@ -221,7 +232,9 @@ const Portrait = styled.figure`
   border: 4px solid #ffffff;
   border-radius: 50%;
   background: #f4f2f4;
-  box-shadow: 0 0 0 1px #e9e8ea, 0 16px 40px rgba(40, 42, 48, 0.1);
+  box-shadow:
+    0 0 0 1px #e9e8ea,
+    0 16px 40px rgba(40, 42, 48, 0.1);
 
   img {
     display: block;
@@ -277,7 +290,9 @@ const HeroIntro = styled.p`
     text-decoration: underline;
     text-decoration-color: #c9c8cc;
     text-underline-offset: 3px;
-    transition: text-decoration-color 160ms ease, color 160ms ease;
+    transition:
+      text-decoration-color 160ms ease,
+      color 160ms ease;
   }
 
   a:hover {
@@ -341,7 +356,9 @@ const NowLink = styled.a`
   padding-bottom: 6px;
   color: #7070ff;
   font-size: 14px;
-  transition: color 160ms ease, border-color 160ms ease;
+  transition:
+    color 160ms ease,
+    border-color 160ms ease;
 
   &:hover {
     border-color: #282a30;
@@ -374,10 +391,13 @@ const ProjectCard = styled.article`
   border: 1px solid #e9e8ea;
   border-radius: 9px;
   background: #ffffff;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6),
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
     0 20px 60px rgba(40, 42, 48, 0.05);
   backdrop-filter: blur(18px) saturate(125%);
-  transition: border-color 180ms ease, transform 180ms ease;
+  transition:
+    border-color 180ms ease,
+    transform 180ms ease;
 
   &:hover {
     border-color: #c9c8cc;
@@ -385,12 +405,14 @@ const ProjectCard = styled.article`
   }
 `
 
-const ProjectImage = styled.img`
-  display: block;
-  width: 100%;
+const ProjectImage = styled.div`
+  position: relative;
   height: calc(100% - 35px);
-  object-fit: cover;
-  object-position: top center;
+
+  img {
+    object-fit: cover;
+    object-position: left top;
+  }
 `
 
 const ProjectPlaceholder = styled.div`
@@ -412,7 +434,8 @@ const ProjectVisual = styled.div`
   backdrop-filter: blur(14px) saturate(120%);
 
   &.blue {
-    background: radial-gradient(
+    background:
+      radial-gradient(
         circle at 72% 44%,
         rgba(112, 112, 255, 0.1),
         transparent 40%
@@ -421,7 +444,8 @@ const ProjectVisual = styled.div`
   }
 
   &.violet {
-    background: radial-gradient(
+    background:
+      radial-gradient(
         circle at 30% 45%,
         rgba(112, 112, 255, 0.1),
         transparent 42%
@@ -430,7 +454,8 @@ const ProjectVisual = styled.div`
   }
 
   &.green {
-    background: radial-gradient(
+    background:
+      radial-gradient(
         circle at 75% 40%,
         rgba(112, 112, 255, 0.1),
         transparent 42%
@@ -439,7 +464,8 @@ const ProjectVisual = styled.div`
   }
 
   &.orange {
-    background: radial-gradient(
+    background:
+      radial-gradient(
         circle at 32% 40%,
         rgba(112, 112, 255, 0.1),
         transparent 42%
@@ -550,7 +576,9 @@ const ContactLink = styled.a`
   padding-bottom: 7px;
   color: #7070ff;
   font-size: 15px;
-  transition: color 160ms ease, border-color 160ms ease;
+  transition:
+    color 160ms ease,
+    border-color 160ms ease;
 
   &:hover {
     border-color: #282a30;
