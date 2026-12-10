@@ -2,52 +2,45 @@ import styled from "styled-components"
 
 const projects = [
   {
-    name: "Cycle",
-    kind: "product / feedback",
+    name: "Atlassian",
+    kind: "Senior Forward Deployed Engineer · 2025 – now",
     description:
-      "A customer feedback product I helped build as part of the founding team — across engineering, product discovery and the decisions that shaped the roadmap.",
+      "Building the new Feedback App on top of Jira Product Discovery, so teams can gather and act on feedback inside the Atlassian suite.",
     tone: "blue",
   },
   {
-    name: "Indeed",
-    kind: "product work",
+    name: "Cycle",
+    kind: "Founding Engineer · 2022 – 2024",
     description:
-      "An earlier project from my product and engineering work. Case study to follow.",
+      "An all-in-one tool for product-centric teams. I built and led the engineering team from inception and owned delivery end to end.",
     tone: "violet",
-  },
-  {
-    name: "UYDSE",
-    kind: "scouting project",
-    description:
-      "A digital project connected to scouting. More of the story to come.",
-    tone: "green",
-  },
-  {
-    name: "Simplycure",
-    kind: "health / supplements",
-    description:
-      "Previously Compliment.me — a personalised supplement recommendation platform for health professionals and their patients.",
-    tone: "orange",
   },
   {
     name: "Skipr",
-    kind: "corporate mobility",
+    kind: "Frontend Developer · 2021 – 2022",
     description:
-      "Frontend product work for a corporate mobility platform.",
+      "Frontend work on a complete corporate mobility platform that brings every mobility option into one company policy.",
+    tone: "green",
+  },
+  {
+    name: "Compliment.me",
+    kind: "Lead Developer · 2021",
+    description:
+      "Personalised vitamin and supplement plans built from expert recommendations.",
+    tone: "orange",
+  },
+  {
+    name: "Wooclap",
+    kind: "Developer → Growth Engineer · 2019 – 2021",
+    description:
+      "Frontend and UI/UX on an interactive learning platform, then internal tooling, automation, tracking and SEO as Growth Engineer.",
     tone: "blue",
   },
   {
-    name: "BookLab",
-    kind: "digital product",
+    name: "Fishtripr",
+    kind: "Trainee → Lead Front-end Developer · 2017 – 2019",
     description:
-      "An earlier digital product project. Case study to follow.",
-    tone: "violet",
-  },
-  {
-    name: "Fish Tripper",
-    kind: "fishing / marketplace",
-    description:
-      "A fishing-trip marketplace connecting anglers worldwide, where I grew from trainee to lead front-end developer.",
+      "A marketplace for fishing trips worldwide, where I grew from trainee to lead front-end developer (Vue.js, Node.js, AWS).",
     tone: "green",
   },
 ]
@@ -59,17 +52,15 @@ const HomePage = () => (
       <HeroGrid />
       <HeroInner>
         <HeroTitle>
-          Digital products,
+          Helping product folks
           <br />
-          <HeroTitleMuted>made with care.</HeroTitleMuted>
+          <HeroTitleMuted>shape better products.</HeroTitleMuted>
         </HeroTitle>
         <HeroIntro>
-          I&apos;m Kevin — a developer, product engineer, product manager and
-          entrepreneur. This is a living record of the things I build and the
-          thinking around them.
+          I&apos;m Kevin, a product engineer and entrepreneur based in Lyon. Ten years of building products, from founding engineer at startups to Forward Deployed Engineer at Atlassian.
         </HeroIntro>
         <HeroActions>
-          <PrimaryLink href="#projects">View highlighted projects</PrimaryLink>
+          <PrimaryLink href="#projects">View selected work</PrimaryLink>
         </HeroActions>
       </HeroInner>
     </Hero>
@@ -78,25 +69,24 @@ const HomePage = () => (
       <SectionEyebrow>Now</SectionEyebrow>
       <NowContent>
         <NowTitle>
-          Working on product at Atlassian, helping shape a new product
-          collection.
+          Senior Forward Deployed Engineer at Atlassian.
         </NowTitle>
         <NowDescription>
-          Building better connections between customer insight, product
-          decisions and delivery.
+          Building the new Feedback App on top of Jira Product Discovery, and
+          working directly with strategic customers to drive adoption.
         </NowDescription>
         <NowLink
-          href="https://www.atlassian.com/collections/product"
+          href="https://www.atlassian.com/software/jira/product-discovery"
           target="_blank"
           rel="noreferrer"
         >
-          Atlassian Product Collection <span aria-hidden="true">↗</span>
+          Jira Product Discovery <span aria-hidden="true">↗</span>
         </NowLink>
       </NowContent>
     </NowSection>
 
     <Section id="projects">
-      <ProjectsTitle>Highlighted projects</ProjectsTitle>
+      <ProjectsTitle>Selected work</ProjectsTitle>
       <ProjectGrid>
         {projects.map(project => (
           <ProjectCard key={project.name}>
@@ -111,16 +101,16 @@ const HomePage = () => (
               </WindowBar>
               <ProjectInterface>
                 <InterfaceSidebar>
-                  <InterfaceLine active />
+                  <InterfaceLine $active />
                   <InterfaceLine />
                   <InterfaceLine />
                   <InterfaceLine />
                 </InterfaceSidebar>
                 <InterfaceMain>
                   <InterfaceHeading />
-                  <InterfaceRow long />
+                  <InterfaceRow $long />
                   <InterfaceRow />
-                  <InterfaceRow short />
+                  <InterfaceRow $short />
                   <InterfaceGraph />
                 </InterfaceMain>
               </ProjectInterface>
@@ -143,7 +133,7 @@ const HomePage = () => (
         Let&apos;s connect.
       </ContactTitle>
       <ContactLink
-        href="https://fr.linkedin.com/in/kevin-tassi/fr"
+        href="https://www.linkedin.com/in/kevin-tassi/"
         target="_blank"
         rel="noreferrer"
       >
@@ -208,10 +198,10 @@ const HeroInner = styled.div`
 `
 
 const HeroTitle = styled.h1`
-  max-width: 820px;
+  max-width: 1060px;
   margin-top: 30px;
   color: #edf4fb;
-  font-size: clamp(56px, 8vw, 106px);
+  font-size: clamp(48px, 7vw, 96px);
   font-weight: 600;
   letter-spacing: -0.075em;
   line-height: 0.98;
@@ -417,12 +407,12 @@ const InterfaceSidebar = styled.div`
   padding: 2px 16px 0 0;
 `
 
-const InterfaceLine = styled.div<{ active?: boolean }>`
-  width: ${({ active }) => (active ? "78%" : "58%")};
+const InterfaceLine = styled.div<{ $active?: boolean }>`
+  width: ${({ $active }) => ($active ? "78%" : "58%")};
   height: 6px;
   margin-bottom: 12px;
   border-radius: 3px;
-  background: ${({ active }) => (active ? "#a9c5ff" : "rgba(220, 235, 255, 0.14)")};
+  background: ${({ $active }) => ($active ? "#a9c5ff" : "rgba(220, 235, 255, 0.14)")};
 `
 
 const InterfaceMain = styled.div`
@@ -439,8 +429,8 @@ const InterfaceHeading = styled.div`
   background: rgba(235, 245, 255, 0.62);
 `
 
-const InterfaceRow = styled.div<{ long?: boolean; short?: boolean }>`
-  width: ${({ long, short }) => (long ? "92%" : short ? "54%" : "72%")} ;
+const InterfaceRow = styled.div<{ $long?: boolean; $short?: boolean }>`
+  width: ${({ $long, $short }) => ($long ? "92%" : $short ? "54%" : "72%")} ;
   height: 7px;
   margin-bottom: 13px;
   border-radius: 4px;

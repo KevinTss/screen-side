@@ -25,12 +25,12 @@ const HeaderSection = () => {
             <Nav>
               <NavLink href="#top">Home</NavLink>
               <NavLink href="#now">Now</NavLink>
-              <NavLink href="#projects">Projects</NavLink>
+              <NavLink href="#projects">Work</NavLink>
               <CVButton onClick={() => setCvOpen(true)}>CV</CVButton>
             </Nav>
             <Actions>
               <LinkedInLink
-                href="https://fr.linkedin.com/in/kevin-tassi/fr"
+                href="https://www.linkedin.com/in/kevin-tassi/"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Kevin Tassi on LinkedIn"
@@ -38,7 +38,7 @@ const HeaderSection = () => {
                 in
               </LinkedInLink>
               <ContactButton
-                href="https://fr.linkedin.com/in/kevin-tassi/fr"
+                href="https://www.linkedin.com/in/kevin-tassi/"
                 target="_blank"
                 rel="noreferrer"
               >
