@@ -157,6 +157,13 @@ const HomePage = () => (
         >
           Substack
         </ContactLink>
+        <ContactLink
+          href="https://github.com/KevinTss"
+          target="_blank"
+          rel="noreferrer"
+        >
+          GitHub
+        </ContactLink>
       </ContactLinks>
     </ContactSection>
   </Page>
