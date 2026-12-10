@@ -132,13 +132,22 @@ const HomePage = () => (
     <ContactSection id="contact">
       <SectionEyebrow>Contact</SectionEyebrow>
       <ContactTitle>Let&apos;s connect.</ContactTitle>
-      <ContactLink
-        href="https://www.linkedin.com/in/kevin-tassi/"
-        target="_blank"
-        rel="noreferrer"
-      >
-        LinkedIn profile
-      </ContactLink>
+      <ContactLinks>
+        <ContactLink
+          href="https://www.linkedin.com/in/kevin-tassi/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          LinkedIn
+        </ContactLink>
+        <ContactLink
+          href="https://substack.com/@kevintss"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Substack
+        </ContactLink>
+      </ContactLinks>
     </ContactSection>
   </Page>
 )
@@ -502,9 +511,15 @@ const ContactTitle = styled.h2`
   line-height: 0.96;
 `
 
+const ContactLinks = styled.div`
+  display: flex;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 36px;
+`
+
 const ContactLink = styled.a`
   display: inline-block;
-  margin-top: 36px;
   border-bottom: 1px solid #7070ff;
   padding-bottom: 7px;
   color: #7070ff;
