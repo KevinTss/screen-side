@@ -10,13 +10,13 @@ const Logo = () => (
 )
 
 const Wordmark = styled.span`
-  color: #eef4fb;
+  color: #282a30;
   font-size: 20px;
   font-weight: 300;
   letter-spacing: 0.02em;
 
   span {
-    color: #8ca3ff;
+    color: #7070ff;
   }
 `
 

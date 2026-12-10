@@ -22,12 +22,12 @@ export const GlobalStyle = createGlobalStyle`
   }
 
   body {
-    background-color: #0d1725;
-    color: #edf4fb;
+    background-color: #ffffff;
+    color: #282a30;
   }
 
   ::selection {
-    background: #5f8fe8;
+    background: #7070ff;
     color: white;
   }
 `

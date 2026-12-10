@@ -7,8 +7,8 @@ export const Header = styled.header`
   height: 74px;
   display: flex;
   justify-content: center;
-  border-bottom: 1px solid rgba(220, 235, 255, 0.12);
-  background-color: rgba(13, 23, 38, 0.68);
+  border-bottom: 1px solid #e9e8ea;
+  background-color: rgba(255, 255, 255, 0.82);
   backdrop-filter: blur(20px) saturate(130%);
   z-index: 2;
 `
@@ -27,11 +27,11 @@ export const Content = styled.div`
 
 
 export const CVButton = styled.button`
-  border: 1px solid rgba(220, 235, 255, 0.28);
+  border: 1px solid #dcdbdd;
   border-radius: 6px;
   padding: 7px 14px;
   background: transparent;
-  color: #dbe5f0;
+  color: #3c4149;
   font-size: 13px;
   font-weight: 500;
   letter-spacing: 0.04em;
@@ -39,8 +39,8 @@ export const CVButton = styled.button`
   transition: border-color 160ms ease, color 160ms ease;
 
   &:hover {
-    border-color: rgba(220, 235, 255, 0.6);
-    color: #ffffff;
+    border-color: #c9c8cc;
+    color: #282a30;
   }
 `
 

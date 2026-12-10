@@ -144,18 +144,18 @@ const Page = styled.div`
   min-height: 100%;
   overflow: hidden;
   background:
-    radial-gradient(circle at 78% 0%, rgba(86, 137, 255, 0.1), transparent 30%),
-    radial-gradient(circle at 8% 42%, rgba(86, 213, 230, 0.045), transparent 25%),
-    #0d1725;
-  color: #edf4fb;
+    radial-gradient(circle at 78% 0%, rgba(112, 112, 255, 0.05), transparent 30%),
+    radial-gradient(circle at 8% 42%, rgba(112, 112, 255, 0.025), transparent 25%),
+    #ffffff;
+  color: #282a30;
 `
 
 const Hero = styled.section`
   position: relative;
   min-height: 700px;
   overflow: hidden;
-  border-bottom: 1px solid rgba(220, 235, 255, 0.1);
-  background: rgba(16, 29, 47, 0.78);
+  border-bottom: 1px solid #e9e8ea;
+  background: #ffffff;
 `
 
 const HeroGlow = styled.div`
@@ -165,7 +165,7 @@ const HeroGlow = styled.div`
   width: 680px;
   height: 680px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(91, 157, 255, 0.14), rgba(91, 157, 255, 0) 68%);
+  background: radial-gradient(circle, rgba(112, 112, 255, 0.09), rgba(112, 112, 255, 0) 68%);
   filter: blur(14px);
   pointer-events: none;
 `
@@ -174,8 +174,8 @@ const HeroGrid = styled.div`
   position: absolute;
   inset: 0;
   opacity: 0.5;
-  background-image: linear-gradient(rgba(203, 225, 255, 0.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(203, 225, 255, 0.06) 1px, transparent 1px);
+  background-image: linear-gradient(rgba(40, 42, 48, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(40, 42, 48, 0.035) 1px, transparent 1px);
   background-size: 64px 64px;
   mask-image: linear-gradient(to bottom, black, transparent 78%);
   pointer-events: none;
@@ -197,7 +197,7 @@ const HeroInner = styled.div`
 const HeroTitle = styled.h1`
   max-width: 1060px;
   margin-top: 30px;
-  color: #edf4fb;
+  color: #282a30;
   font-size: clamp(48px, 7vw, 96px);
   font-weight: 600;
   letter-spacing: -0.075em;
@@ -205,13 +205,13 @@ const HeroTitle = styled.h1`
 `
 
 const HeroTitleMuted = styled.span`
-  color: #9aabba;
+  color: #86848d;
 `
 
 const HeroIntro = styled.p`
   max-width: 520px;
   margin-top: 34px;
-  color: #b2bfce;
+  color: #6f6e77;
   font-size: 17px;
   line-height: 1.65;
 `
@@ -234,7 +234,7 @@ const NowSection = styled.section`
   max-width: 1180px;
   margin: 0 auto;
   padding: 82px 0 94px;
-  border-bottom: 1px solid rgba(220, 235, 255, 0.1);
+  border-bottom: 1px solid #e9e8ea;
 
   @media only screen and (max-width: 760px) {
     width: calc(100% - 36px);
@@ -248,7 +248,7 @@ const NowContent = styled.div`
 `
 
 const NowTitle = styled.h2`
-  color: #edf4fb;
+  color: #282a30;
   font-size: clamp(32px, 4.5vw, 58px);
   font-weight: 500;
   letter-spacing: -0.065em;
@@ -258,7 +258,7 @@ const NowTitle = styled.h2`
 const NowDescription = styled.p`
   max-width: 520px;
   margin-top: 22px;
-  color: #aebdcd;
+  color: #6f6e77;
   font-size: 15px;
   line-height: 1.6;
 `
@@ -268,21 +268,21 @@ const NowLink = styled.a`
   align-items: center;
   gap: 8px;
   margin-top: 24px;
-  border-bottom: 1px solid rgba(159, 194, 255, 0.7);
+  border-bottom: 1px solid rgba(112, 112, 255, 0.45);
   padding-bottom: 6px;
-  color: #b7d0ff;
+  color: #7070ff;
   font-size: 14px;
   transition: color 160ms ease, border-color 160ms ease;
 
   &:hover {
-    border-color: #d7edff;
-    color: #edf4fb;
+    border-color: #282a30;
+    color: #282a30;
   }
 `
 
 const ProjectsTitle = styled.h2`
   margin-bottom: 28px;
-  color: #edf4fb;
+  color: #282a30;
   font-size: clamp(30px, 4vw, 48px);
   font-weight: 500;
   letter-spacing: -0.06em;
@@ -301,15 +301,15 @@ const ProjectGrid = styled.div`
 
 const ProjectCard = styled.article`
   overflow: hidden;
-  border: 1px solid rgba(220, 235, 255, 0.13);
+  border: 1px solid #e9e8ea;
   border-radius: 9px;
-  background: rgba(29, 47, 68, 0.46);
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 20px 60px rgba(0, 0, 0, 0.12);
+  background: #ffffff;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 20px 60px rgba(40, 42, 48, 0.05);
   backdrop-filter: blur(18px) saturate(125%);
   transition: border-color 180ms ease, transform 180ms ease;
 
   &:hover {
-    border-color: rgba(187, 222, 255, 0.34);
+    border-color: #c9c8cc;
     transform: translateY(-3px);
   }
 `
@@ -327,7 +327,7 @@ const ProjectPlaceholder = styled.div`
   align-items: center;
   justify-content: center;
   height: calc(100% - 35px);
-  color: #6d7f94;
+  color: #86848d;
   font-family: "Courier New", monospace;
   font-size: 12px;
 `
@@ -336,24 +336,24 @@ const ProjectVisual = styled.div`
   position: relative;
   height: 240px;
   overflow: hidden;
-  border-bottom: 1px solid rgba(220, 235, 255, 0.1);
-  background: rgba(21, 38, 58, 0.52);
+  border-bottom: 1px solid #e9e8ea;
+  background: #f4f2f4;
   backdrop-filter: blur(14px) saturate(120%);
 
   &.blue {
-    background: radial-gradient(circle at 72% 44%, rgba(92, 151, 244, 0.3), transparent 40%), rgba(21, 38, 58, 0.58);
+    background: radial-gradient(circle at 72% 44%, rgba(112, 112, 255, 0.1), transparent 40%), #f4f2f4;
   }
 
   &.violet {
-    background: radial-gradient(circle at 30% 45%, rgba(135, 113, 231, 0.24), transparent 42%), rgba(31, 35, 65, 0.58);
+    background: radial-gradient(circle at 30% 45%, rgba(112, 112, 255, 0.1), transparent 42%), #f4f2f4;
   }
 
   &.green {
-    background: radial-gradient(circle at 75% 40%, rgba(65, 189, 154, 0.2), transparent 42%), rgba(20, 49, 53, 0.52);
+    background: radial-gradient(circle at 75% 40%, rgba(112, 112, 255, 0.1), transparent 42%), #f4f2f4;
   }
 
   &.orange {
-    background: radial-gradient(circle at 32% 40%, rgba(223, 148, 77, 0.18), transparent 42%), rgba(54, 41, 37, 0.48);
+    background: radial-gradient(circle at 32% 40%, rgba(112, 112, 255, 0.1), transparent 42%), #f4f2f4;
   }
 `
 
@@ -361,7 +361,7 @@ const WindowBar = styled.div`
   display: flex;
   align-items: center;
   height: 35px;
-  border-bottom: 1px solid rgba(220, 235, 255, 0.08);
+  border-bottom: 1px solid #e9e8ea;
   padding: 0 12px;
 `
 
@@ -373,13 +373,13 @@ const WindowDots = styled.div`
     width: 5px;
     height: 5px;
     border-radius: 50%;
-    background: #6d7f94;
+    background: #86848d;
   }
 `
 
 const WindowTitle = styled.span`
   margin-left: 12px;
-  color: #91a2b5;
+  color: #6f6e77;
   font-family: "SFMono-Regular", Consolas, monospace;
   font-size: 9px;
 `
@@ -399,7 +399,7 @@ const ProjectMeta = styled.div`
   display: flex;
   justify-content: space-between;
   gap: 16px;
-  color: #8192a8;
+  color: #6f6e77;
   font-family: "SFMono-Regular", Consolas, monospace;
   font-size: 10px;
   letter-spacing: 0.04em;
@@ -408,7 +408,7 @@ const ProjectMeta = styled.div`
 
 const ProjectName = styled.h2`
   margin-top: 22px;
-  color: #edf4fb;
+  color: #282a30;
   font-size: 26px;
   font-weight: 500;
   letter-spacing: -0.04em;
@@ -417,13 +417,13 @@ const ProjectName = styled.h2`
 const ProjectDescription = styled.p`
   max-width: 420px;
   margin-top: 12px;
-  color: #b0bdcc;
+  color: #6f6e77;
   font-size: 14px;
   line-height: 1.6;
 `
 
 const SectionEyebrow = styled.p`
-  color: #91b5ff;
+  color: #7070ff;
   font-family: "SFMono-Regular", Consolas, monospace;
   font-size: 10px;
   letter-spacing: 0.1em;
@@ -444,7 +444,7 @@ const ContactSection = styled.section`
 
 const ContactTitle = styled.h2`
   margin-top: 27px;
-  color: #edf4fb;
+  color: #282a30;
   font-size: clamp(46px, 7vw, 94px);
   font-weight: 500;
   letter-spacing: -0.08em;
@@ -454,15 +454,15 @@ const ContactTitle = styled.h2`
 const ContactLink = styled.a`
   display: inline-block;
   margin-top: 36px;
-  border-bottom: 1px solid #86baff;
+  border-bottom: 1px solid #7070ff;
   padding-bottom: 7px;
-  color: #9fc2ff;
+  color: #7070ff;
   font-size: 15px;
   transition: color 160ms ease, border-color 160ms ease;
 
   &:hover {
-    border-color: #c5e8ff;
-    color: #edf4fb;
+    border-color: #282a30;
+    color: #282a30;
   }
 `
 
