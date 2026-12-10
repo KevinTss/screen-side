@@ -313,10 +313,11 @@ const NowContent = styled.div`
 
 const NowTitle = styled.h2`
   color: #282a30;
-  font-size: clamp(32px, 4.5vw, 58px);
-  font-weight: 500;
-  letter-spacing: -0.065em;
-  line-height: 1.02;
+  font-size: clamp(30px, 3.8vw, 46px);
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
 `
 
 const NowDescription = styled.p`
@@ -347,10 +348,11 @@ const NowLink = styled.a`
 const ProjectsTitle = styled.h2`
   margin-bottom: 28px;
   color: #282a30;
-  font-size: clamp(30px, 4vw, 48px);
-  font-weight: 500;
-  letter-spacing: -0.06em;
-  line-height: 1;
+  font-size: clamp(28px, 3.4vw, 40px);
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
 `
 
 const ProjectGrid = styled.div`
@@ -487,9 +489,10 @@ const ProjectMeta = styled.div`
 const ProjectName = styled.h2`
   margin-top: 22px;
   color: #282a30;
-  font-size: 26px;
-  font-weight: 500;
-  letter-spacing: -0.04em;
+  font-size: 24px;
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
 `
 
 const ProjectDescription = styled.p`
@@ -523,10 +526,11 @@ const ContactSection = styled.section`
 const ContactTitle = styled.h2`
   margin-top: 27px;
   color: #282a30;
-  font-size: clamp(46px, 7vw, 94px);
-  font-weight: 500;
-  letter-spacing: -0.08em;
-  line-height: 0.96;
+  font-size: clamp(36px, 4.8vw, 56px);
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
 `
 
 const ContactLinks = styled.div`
