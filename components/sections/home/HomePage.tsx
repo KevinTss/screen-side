@@ -67,9 +67,9 @@ const HomePage = () => (
           </Wave>
         </HeroTitle>
         <HeroIntro>
-          I help product teams turn customer feedback into clear priorities, and
-          clear priorities into shipped products. From discovery and roadmaps to
-          hands-on engineering, from the first idea to launch.
+          I turn fuzzy ideas into products people actually use. Curious by
+          nature and a builder at heart, I love the whole journey: talking to
+          users, shaping the right thing, and shipping it.
         </HeroIntro>
       </HeroInner>
     </Hero>
