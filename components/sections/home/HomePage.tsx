@@ -1,4 +1,4 @@
-import styled from "styled-components"
+import styled, { keyframes } from "styled-components"
 
 const projects = [
   {
@@ -62,9 +62,9 @@ const HomePage = () => (
         </Portrait>
         <HeroTitle>
           Hi, I&apos;m Kevin{" "}
-          <span role="img" aria-label="waving hand">
+          <Wave role="img" aria-label="waving hand">
             👋
-          </span>
+          </Wave>
         </HeroTitle>
         <HeroIntro>
           I help product teams turn customer feedback into clear priorities, and
@@ -230,6 +230,25 @@ const Portrait = styled.figure`
   @media only screen and (max-width: 760px) {
     width: 104px;
     height: 104px;
+  }
+`
+
+const wave = keyframes`
+  0%, 100% { transform: rotate(0deg); }
+  15% { transform: rotate(14deg); }
+  30% { transform: rotate(-6deg); }
+  45% { transform: rotate(12deg); }
+  60% { transform: rotate(-2deg); }
+  75% { transform: rotate(6deg); }
+`
+
+const Wave = styled.span`
+  display: inline-block;
+  transform-origin: 70% 75%;
+  animation: ${wave} 2.6s ease-in-out infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
   }
 `
 
