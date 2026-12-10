@@ -67,9 +67,9 @@ const HomePage = () => (
           </Wave>
         </HeroTitle>
         <HeroIntro>
-          I turn fuzzy ideas into products people actually use. Curious by
-          nature and a builder at heart, I love the whole journey: talking to
-          users, shaping the right thing, and shipping it.
+          Builder at heart. I&apos;ve spent ten years turning ideas into
+          products, as an engineer, a founder and a product person, always close
+          to the people who use them.
         </HeroIntro>
       </HeroInner>
     </Hero>
