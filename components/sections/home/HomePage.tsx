@@ -7,7 +7,7 @@ const projects = [
     image: "/projects/atlassian.webp",
     kind: "Product · 2025 – now",
     description:
-      "Working on the Feedback App on top of Jira Product Discovery, so teams can gather and act on feedback inside the Atlassian suite. Joined as Solution Engineer, then Forward Deployed Engineer.",
+      "Feedback, a new app in the Atlassian Product Collection. It captures customer feedback from support, sales, calls and surveys, and uses AI to surface the signal product teams should act on, connected to Jira Product Discovery.",
     tone: "blue",
   },
   {
@@ -15,7 +15,7 @@ const projects = [
     image: "/projects/cycle.webp",
     kind: "Founding Engineer · 2022 – 2024",
     description:
-      "An all-in-one tool for product-centric teams. I built and led the engineering team from inception and owned delivery end to end.",
+      "A feedback hub for product teams. Cycle gathered customer feedback from every channel, turned it into insights and linked it to the roadmap, so teams could explore, prioritize, plan, ship and tell customers what changed, all in one place.",
     tone: "violet",
   },
   {
@@ -23,7 +23,7 @@ const projects = [
     image: "/projects/skipr.webp",
     kind: "Frontend Developer · 2021 – 2022",
     description:
-      "Frontend work on a complete corporate mobility platform that brings every mobility option into one company policy.",
+      "A corporate mobility platform. Companies give employees one budget and one app to use every mobility option, from public transport to shared bikes and cars, while fleet managers keep a flexible, sustainable policy without the admin work.",
     tone: "green",
   },
   {
@@ -31,7 +31,7 @@ const projects = [
     image: "/projects/simplycure.webp",
     kind: "Lead Developer · 2021",
     description:
-      "Formerly Compliment.me. Health practitioners compare supplements from hundreds of labs and send recommendations their patients can order.",
+      "Formerly Compliment.me. A platform where health practitioners compare supplements from more than 250 labs, send a personalised recommendation in minutes and see what their patients actually order.",
     tone: "orange",
   },
   {
@@ -39,7 +39,7 @@ const projects = [
     image: "/projects/wooclap.webp",
     kind: "Developer → Growth Engineer · 2019 – 2021",
     description:
-      "Frontend and UI/UX on an interactive learning platform, then internal tooling, automation, tracking and SEO as Growth Engineer.",
+      "An interactive platform that turns classes, trainings and conferences into active learning. Audiences answer live polls, quizzes, word clouds and Q&A from their phones, and results appear on screen in real time.",
     tone: "blue",
   },
   {
@@ -47,7 +47,7 @@ const projects = [
     image: "/projects/fishtripr.webp",
     kind: "Trainee → Lead Front-end Developer · 2017 – 2019",
     description:
-      "A marketplace for fishing trips worldwide, where I grew from trainee to lead front-end developer (Vue.js, Node.js, AWS).",
+      "A travel marketplace for anglers. Fishtripr let people search, compare and book hundreds of handpicked fishing trips, guides, lodges and fisheries around the world.",
     tone: "green",
   },
 ]
@@ -68,7 +68,7 @@ const HomePage = () => (
           />
         </Portrait>
         <HeroTitle>
-          Hi, I&apos;m Kevin{" "}
+          Hi, I&apos;m Kev{" "}
           <Wave role="img" aria-label="waving hand">
             👋
           </Wave>
@@ -101,7 +101,7 @@ const HomePage = () => (
     </NowSection>
 
     <Section id="projects">
-      <ProjectsTitle>Selected work</ProjectsTitle>
+      <ProjectsTitle>Highlighted projects</ProjectsTitle>
       <ProjectGrid>
         {projects.map(project => (
           <ProjectCard key={project.name}>
