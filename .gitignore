@@ -69,3 +69,4 @@ yarn-error.log
 
 .next
 *.tsbuildinfo
+next-env.d.ts
