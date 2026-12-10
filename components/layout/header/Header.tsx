@@ -1,14 +1,5 @@
 import { useState } from "react"
-import {
-  Header,
-  Content,
-  Nav,
-  NavLink,
-  CVButton,
-  Actions,
-  LinkedInLink,
-  ContactButton,
-} from "./style"
+import { Header, Content, CVButton } from "./style"
 import { Container } from "../../../styles"
 import Logo from "../../logo"
 import CVModal from "../../cv-modal/CVModal"
@@ -22,29 +13,7 @@ const HeaderSection = () => {
         <Container>
           <Content>
             <Logo />
-            <Nav>
-              <NavLink href="#top">Home</NavLink>
-              <NavLink href="#now">Now</NavLink>
-              <NavLink href="#projects">Work</NavLink>
-              <CVButton onClick={() => setCvOpen(true)}>CV</CVButton>
-            </Nav>
-            <Actions>
-              <LinkedInLink
-                href="https://www.linkedin.com/in/kevin-tassi/"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="Kevin Tassi on LinkedIn"
-              >
-                in
-              </LinkedInLink>
-              <ContactButton
-                href="https://www.linkedin.com/in/kevin-tassi/"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Contact me
-              </ContactButton>
-            </Actions>
+            <CVButton onClick={() => setCvOpen(true)}>CV</CVButton>
           </Content>
         </Container>
       </Header>

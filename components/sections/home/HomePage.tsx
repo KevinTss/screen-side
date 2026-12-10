@@ -3,6 +3,7 @@ import styled from "styled-components"
 const projects = [
   {
     name: "Atlassian",
+    image: "/projects/atlassian.jpg",
     kind: "Senior Forward Deployed Engineer · 2025 – now",
     description:
       "Building the new Feedback App on top of Jira Product Discovery, so teams can gather and act on feedback inside the Atlassian suite.",
@@ -10,6 +11,7 @@ const projects = [
   },
   {
     name: "Cycle",
+    image: null,
     kind: "Founding Engineer · 2022 – 2024",
     description:
       "An all-in-one tool for product-centric teams. I built and led the engineering team from inception and owned delivery end to end.",
@@ -17,20 +19,23 @@ const projects = [
   },
   {
     name: "Skipr",
+    image: "/projects/skipr.jpg",
     kind: "Frontend Developer · 2021 – 2022",
     description:
       "Frontend work on a complete corporate mobility platform that brings every mobility option into one company policy.",
     tone: "green",
   },
   {
-    name: "Compliment.me",
+    name: "Simplycure",
+    image: "/projects/simplycure.jpg",
     kind: "Lead Developer · 2021",
     description:
-      "Personalised vitamin and supplement plans built from expert recommendations.",
+      "Formerly Compliment.me. Health practitioners compare supplements from hundreds of labs and send recommendations their patients can order.",
     tone: "orange",
   },
   {
     name: "Wooclap",
+    image: "/projects/wooclap.jpg",
     kind: "Developer → Growth Engineer · 2019 – 2021",
     description:
       "Frontend and UI/UX on an interactive learning platform, then internal tooling, automation, tracking and SEO as Growth Engineer.",
@@ -38,6 +43,7 @@ const projects = [
   },
   {
     name: "Fishtripr",
+    image: null,
     kind: "Trainee → Lead Front-end Developer · 2017 – 2019",
     description:
       "A marketplace for fishing trips worldwide, where I grew from trainee to lead front-end developer (Vue.js, Node.js, AWS).",
@@ -59,9 +65,6 @@ const HomePage = () => (
         <HeroIntro>
           I&apos;m Kevin, a product engineer and entrepreneur based in Lyon. Ten years of building products, from founding engineer at startups to Forward Deployed Engineer at Atlassian.
         </HeroIntro>
-        <HeroActions>
-          <PrimaryLink href="#projects">View selected work</PrimaryLink>
-        </HeroActions>
       </HeroInner>
     </Hero>
 
@@ -99,21 +102,15 @@ const HomePage = () => (
                 </WindowDots>
                 <WindowTitle>{project.name.toLowerCase()}</WindowTitle>
               </WindowBar>
-              <ProjectInterface>
-                <InterfaceSidebar>
-                  <InterfaceLine $active />
-                  <InterfaceLine />
-                  <InterfaceLine />
-                  <InterfaceLine />
-                </InterfaceSidebar>
-                <InterfaceMain>
-                  <InterfaceHeading />
-                  <InterfaceRow $long />
-                  <InterfaceRow />
-                  <InterfaceRow $short />
-                  <InterfaceGraph />
-                </InterfaceMain>
-              </ProjectInterface>
+              {project.image ? (
+                <ProjectImage
+                  src={project.image}
+                  alt={`${project.name} screenshot`}
+                  loading="lazy"
+                />
+              ) : (
+                <ProjectPlaceholder>Image coming soon</ProjectPlaceholder>
+              )}
             </ProjectVisual>
             <ProjectBody>
               <ProjectMeta>
@@ -219,32 +216,7 @@ const HeroIntro = styled.p`
   line-height: 1.65;
 `
 
-const HeroActions = styled.div`
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  margin-top: 34px;
-`
 
-const PrimaryLink = styled.a`
-  display: inline-flex;
-  align-items: center;
-  min-height: 38px;
-  border: 1px solid rgba(183, 225, 255, 0.48);
-  border-radius: 6px;
-  padding: 0 15px;
-  background: linear-gradient(135deg, rgba(105, 139, 244, 0.9), rgba(82, 184, 211, 0.86));
-  box-shadow: 0 10px 28px rgba(65, 123, 209, 0.18);
-  color: white;
-  font-size: 13px;
-  font-weight: 600;
-  transition: background 160ms ease, transform 160ms ease;
-
-  &:hover {
-    background: linear-gradient(135deg, rgba(123, 153, 249, 0.96), rgba(95, 198, 222, 0.92));
-    transform: translateY(-1px);
-  }
-`
 
 const Section = styled.section`
   width: calc(100% - 64px);
@@ -342,6 +314,24 @@ const ProjectCard = styled.article`
   }
 `
 
+const ProjectImage = styled.img`
+  display: block;
+  width: 100%;
+  height: calc(100% - 35px);
+  object-fit: cover;
+  object-position: top center;
+`
+
+const ProjectPlaceholder = styled.div`
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: calc(100% - 35px);
+  color: #6d7f94;
+  font-family: "Courier New", monospace;
+  font-size: 12px;
+`
+
 const ProjectVisual = styled.div`
   position: relative;
   height: 240px;
@@ -394,59 +384,12 @@ const WindowTitle = styled.span`
   font-size: 9px;
 `
 
-const ProjectInterface = styled.div`
-  display: flex;
-  height: 205px;
-  padding: 26px 26px 24px;
-  opacity: 0.82;
-`
 
-const InterfaceSidebar = styled.div`
-  width: 19%;
-  border-right: 1px solid rgba(220, 235, 255, 0.12);
-  padding: 2px 16px 0 0;
-`
 
-const InterfaceLine = styled.div<{ $active?: boolean }>`
-  width: ${({ $active }) => ($active ? "78%" : "58%")};
-  height: 6px;
-  margin-bottom: 12px;
-  border-radius: 3px;
-  background: ${({ $active }) => ($active ? "#a9c5ff" : "rgba(220, 235, 255, 0.14)")};
-`
 
-const InterfaceMain = styled.div`
-  position: relative;
-  width: 81%;
-  padding-left: 24px;
-`
 
-const InterfaceHeading = styled.div`
-  width: 38%;
-  height: 9px;
-  margin-bottom: 22px;
-  border-radius: 4px;
-  background: rgba(235, 245, 255, 0.62);
-`
 
-const InterfaceRow = styled.div<{ $long?: boolean; $short?: boolean }>`
-  width: ${({ $long, $short }) => ($long ? "92%" : $short ? "54%" : "72%")} ;
-  height: 7px;
-  margin-bottom: 13px;
-  border-radius: 4px;
-  background: rgba(220, 235, 255, 0.16);
-`
 
-const InterfaceGraph = styled.div`
-  position: absolute;
-  right: 0;
-  bottom: 0;
-  left: 24px;
-  height: 54px;
-  border-top: 1px solid rgba(220, 235, 255, 0.14);
-  background: linear-gradient(150deg, transparent 38%, rgba(147, 177, 255, 0.16) 39%, rgba(147, 177, 255, 0.16) 40%, transparent 41%),
-    linear-gradient(30deg, transparent 56%, rgba(147, 177, 255, 0.16) 57%, rgba(147, 177, 255, 0.16) 58%, transparent 59%);
-`
 
 const ProjectBody = styled.div`
   padding: 21px 22px 23px;
