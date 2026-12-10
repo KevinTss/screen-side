@@ -1,14 +1,14 @@
 import styled from "styled-components"
-import { COLOR } from "../../../utils/constants"
-
 export const Footer = styled.footer`
   display: flex;
   justify-content: center;
-  padding: 10px 0;
-  background-color: ${COLOR.CLOUD_BURST};
+  border-top: 1px solid rgba(220, 235, 255, 0.1);
+  padding: 28px 0 36px;
+  background-color: #0b1522;
 
   p {
-    color: white;
-    font-size: 0.75rem;
+    color: #8494a8;
+    font-family: "Courier New", monospace;
+    font-size: 0.6875rem;
   }
 `

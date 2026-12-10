@@ -1,11 +1,11 @@
 import NextHead from "next/head"
 import SchemaOrg from "./schema-org"
 
-const websiteName = "Screen Side"
-const baseUrl = "https://www.screenside.be"
-const title = `Build Web sites and apps | ${websiteName}`
+const websiteName = "ScreenSide"
+const baseUrl = "https://screenside.be"
+const title = `ScreenSide — Kevin Tassi’s digital practice`
 const description =
-  "Build and maintain websites, applications or other project your need."
+  "Projects and notes from Kevin Tassi, working across code, product and entrepreneurship."
 const facebookAppID = "1245595732188922"
 
 const Head = () => (
@@ -18,11 +18,11 @@ const Head = () => (
         name="viewport"
       />
       <meta
-        content="web, websites, sites, app, apps, HTML, CSS, JavaScript"
+        content="digital products, product engineering, software, entrepreneurship"
         name="keywords"
       />
       <meta content={description} name="description" />
-      <meta name="author" content="Screen Side" />
+      <meta name="author" content="Kevin Tassi" />
       <link href={baseUrl} rel="canonical" />
       <link rel="alternate" href={baseUrl} hrefLang="x-default" />
       <link rel="alternate" href={baseUrl} hrefLang="en" />

@@ -1,5 +1,4 @@
 import { createGlobalStyle } from "styled-components"
-import { COLOR } from "../utils/constants"
 
 export const GlobalStyle = createGlobalStyle`
   * {
@@ -7,7 +6,7 @@ export const GlobalStyle = createGlobalStyle`
     padding: 0;
     box-sizing: border-box;
     text-decoration: none;
-    font-family: 'Montserrat Alternates', sans-serif;
+    font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   }
 
   html,
@@ -23,6 +22,12 @@ export const GlobalStyle = createGlobalStyle`
   }
 
   body {
-    background-color: ${COLOR.MYSTIC};
+    background-color: #0d1725;
+    color: #edf4fb;
+  }
+
+  ::selection {
+    background: #5f8fe8;
+    color: white;
   }
 `
