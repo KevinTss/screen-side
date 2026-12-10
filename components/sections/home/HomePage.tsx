@@ -80,8 +80,8 @@ const HomePage = () => (
         <NowTitle>Building a new product at Atlassian.</NowTitle>
         <NowDescription>
           Part of the new Atlassian Product Collection, which brings customer
-          insights, prioritization and delivery together so product teams can
-          make better decisions in the AI era.
+          signal, prioritization and delivery together so product teams can make
+          better decisions in the AI era.
         </NowDescription>
         <NowLink
           href="https://www.atlassian.com/collections/product"
