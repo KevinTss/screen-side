@@ -4,7 +4,7 @@ const projects = [
   {
     name: "Atlassian",
     image: "/projects/atlassian.webp",
-    kind: "Product Manager · 2025 – now",
+    kind: "Product · 2025 – now",
     description:
       "Working on the Feedback App on top of Jira Product Discovery, so teams can gather and act on feedback inside the Atlassian suite. Joined as Solution Engineer, then Forward Deployed Engineer.",
     tone: "blue",
@@ -77,7 +77,7 @@ const HomePage = () => (
     <NowSection id="now">
       <SectionEyebrow>Now</SectionEyebrow>
       <NowContent>
-        <NowTitle>Product Manager at Atlassian.</NowTitle>
+        <NowTitle>Product at Atlassian.</NowTitle>
         <NowDescription>
           Shaping the Feedback App on top of Jira Product Discovery, connecting
           customer insight, product decisions and delivery.
