@@ -3,9 +3,13 @@ import styled from "styled-components"
 export { GlobalStyle } from "./GlobalStyle"
 
 export const Container = styled.div`
-  max-width: 1096px;
-  width: 100%;
-  margin: 0 20px;
+  max-width: 1180px;
+  width: calc(100% - 64px);
+  margin: 0 auto;
+
+  @media only screen and (max-width: 760px) {
+    width: calc(100% - 36px);
+  }
 `
 
 export const Main = styled.main`

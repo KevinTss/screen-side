@@ -10,7 +10,7 @@ import { ServerStyleSheet } from "styled-components"
 
 class MyDocument extends Document {
   static async getInitialProps(
-    ctx: DocumentContext
+    ctx: DocumentContext,
   ): Promise<DocumentInitialProps> {
     const sheet = new ServerStyleSheet()
     const originalRenderPage = ctx.renderPage
@@ -42,10 +42,6 @@ class MyDocument extends Document {
       <Html lang="en">
         <Head>
           <link rel="icon" type="image/x-icon" href="favicon.ico" />
-          <link
-            href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@300;700&display=swap"
-            rel="stylesheet"
-          />
           {!!process.env.GA_TRACKING_ID && (
             <>
               <script
