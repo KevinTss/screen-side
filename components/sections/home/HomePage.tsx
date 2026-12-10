@@ -3,7 +3,7 @@ import styled from "styled-components"
 const projects = [
   {
     name: "Atlassian",
-    image: "/projects/atlassian.jpg",
+    image: "/projects/atlassian.webp",
     kind: "Senior Forward Deployed Engineer · 2025 – now",
     description:
       "Building the new Feedback App on top of Jira Product Discovery, so teams can gather and act on feedback inside the Atlassian suite.",
@@ -11,7 +11,7 @@ const projects = [
   },
   {
     name: "Cycle",
-    image: "/projects/cycle.jpg",
+    image: "/projects/cycle.webp",
     kind: "Founding Engineer · 2022 – 2024",
     description:
       "An all-in-one tool for product-centric teams. I built and led the engineering team from inception and owned delivery end to end.",
@@ -19,7 +19,7 @@ const projects = [
   },
   {
     name: "Skipr",
-    image: "/projects/skipr.jpg",
+    image: "/projects/skipr.webp",
     kind: "Frontend Developer · 2021 – 2022",
     description:
       "Frontend work on a complete corporate mobility platform that brings every mobility option into one company policy.",
@@ -27,7 +27,7 @@ const projects = [
   },
   {
     name: "Simplycure",
-    image: "/projects/simplycure.jpg",
+    image: "/projects/simplycure.webp",
     kind: "Lead Developer · 2021",
     description:
       "Formerly Compliment.me. Health practitioners compare supplements from hundreds of labs and send recommendations their patients can order.",
@@ -35,7 +35,7 @@ const projects = [
   },
   {
     name: "Wooclap",
-    image: "/projects/wooclap.jpg",
+    image: "/projects/wooclap.webp",
     kind: "Developer → Growth Engineer · 2019 – 2021",
     description:
       "Frontend and UI/UX on an interactive learning platform, then internal tooling, automation, tracking and SEO as Growth Engineer.",
@@ -43,7 +43,7 @@ const projects = [
   },
   {
     name: "Fishtripr",
-    image: "/projects/fishtripr.jpg",
+    image: "/projects/fishtripr.webp",
     kind: "Trainee → Lead Front-end Developer · 2017 – 2019",
     description:
       "A marketplace for fishing trips worldwide, where I grew from trainee to lead front-end developer (Vue.js, Node.js, AWS).",
@@ -55,15 +55,22 @@ const HomePage = () => (
   <Page id="top">
     <Hero>
       <HeroGlow />
-      <HeroGrid />
       <HeroInner>
+        <Portrait>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/kevin.webp" alt="Kevin Tassi" width={640} height={800} />
+        </Portrait>
         <HeroTitle>
-          Helping product folks
-          <br />
-          <HeroTitleMuted>shape better products.</HeroTitleMuted>
+          Hi, I&apos;m Kevin{" "}
+          <span role="img" aria-label="waving hand">
+            👋
+          </span>
         </HeroTitle>
         <HeroIntro>
-          I&apos;m Kevin, a product engineer and entrepreneur based in Lyon. Ten years of building products, from founding engineer at startups to Forward Deployed Engineer at Atlassian.
+          I help product folks shape better products. I&apos;m a{" "}
+          <a href="#now">Forward Deployed Engineer at Atlassian</a>, was a{" "}
+          <a href="#projects">founding engineer at Cycle</a>, and have been
+          building for the web for over ten years from Lyon.
         </HeroIntro>
       </HeroInner>
     </Hero>
@@ -71,9 +78,7 @@ const HomePage = () => (
     <NowSection id="now">
       <SectionEyebrow>Now</SectionEyebrow>
       <NowContent>
-        <NowTitle>
-          Senior Forward Deployed Engineer at Atlassian.
-        </NowTitle>
+        <NowTitle>Senior Forward Deployed Engineer at Atlassian.</NowTitle>
         <NowDescription>
           Building the new Feedback App on top of Jira Product Discovery, and
           working directly with strategic customers to drive adoption.
@@ -126,9 +131,7 @@ const HomePage = () => (
 
     <ContactSection id="contact">
       <SectionEyebrow>Contact</SectionEyebrow>
-      <ContactTitle>
-        Let&apos;s connect.
-      </ContactTitle>
+      <ContactTitle>Let&apos;s connect.</ContactTitle>
       <ContactLink
         href="https://www.linkedin.com/in/kevin-tassi/"
         target="_blank"
@@ -143,16 +146,23 @@ const HomePage = () => (
 const Page = styled.div`
   min-height: 100%;
   overflow: hidden;
-  background:
-    radial-gradient(circle at 78% 0%, rgba(112, 112, 255, 0.05), transparent 30%),
-    radial-gradient(circle at 8% 42%, rgba(112, 112, 255, 0.025), transparent 25%),
+  background: radial-gradient(
+      circle at 78% 0%,
+      rgba(112, 112, 255, 0.05),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 8% 42%,
+      rgba(112, 112, 255, 0.025),
+      transparent 25%
+    ),
     #ffffff;
   color: #282a30;
 `
 
 const Hero = styled.section`
   position: relative;
-  min-height: 700px;
+
   overflow: hidden;
   border-bottom: 1px solid #e9e8ea;
   background: #ffffff;
@@ -165,58 +175,85 @@ const HeroGlow = styled.div`
   width: 680px;
   height: 680px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(112, 112, 255, 0.09), rgba(112, 112, 255, 0) 68%);
+  background: radial-gradient(
+    circle,
+    rgba(112, 112, 255, 0.09),
+    rgba(112, 112, 255, 0) 68%
+  );
   filter: blur(14px);
-  pointer-events: none;
-`
-
-const HeroGrid = styled.div`
-  position: absolute;
-  inset: 0;
-  opacity: 0.5;
-  background-image: linear-gradient(rgba(40, 42, 48, 0.035) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(40, 42, 48, 0.035) 1px, transparent 1px);
-  background-size: 64px 64px;
-  mask-image: linear-gradient(to bottom, black, transparent 78%);
   pointer-events: none;
 `
 
 const HeroInner = styled.div`
   position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   width: calc(100% - 64px);
-  max-width: 1180px;
+  max-width: 760px;
   margin: 0 auto;
-  padding: 166px 0 124px;
+  padding: 120px 0 112px;
+  text-align: center;
 
   @media only screen and (max-width: 760px) {
     width: calc(100% - 36px);
-    padding: 112px 0 102px;
+    padding: 72px 0 80px;
+  }
+`
+
+const Portrait = styled.figure`
+  width: 128px;
+  height: 128px;
+  margin: 0 0 32px;
+  overflow: hidden;
+  border: 4px solid #ffffff;
+  border-radius: 50%;
+  background: #f4f2f4;
+  box-shadow: 0 0 0 1px #e9e8ea, 0 16px 40px rgba(40, 42, 48, 0.1);
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 22%;
+  }
+
+  @media only screen and (max-width: 760px) {
+    width: 104px;
+    height: 104px;
   }
 `
 
 const HeroTitle = styled.h1`
-  max-width: 1060px;
-  margin-top: 30px;
   color: #282a30;
-  font-size: clamp(48px, 7vw, 96px);
-  font-weight: 600;
-  letter-spacing: -0.075em;
-  line-height: 0.98;
-`
-
-const HeroTitleMuted = styled.span`
-  color: #86848d;
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  font-size: clamp(44px, 6vw, 68px);
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
 `
 
 const HeroIntro = styled.p`
-  max-width: 520px;
-  margin-top: 34px;
+  max-width: 560px;
+  margin-top: 22px;
   color: #6f6e77;
-  font-size: 17px;
-  line-height: 1.65;
+  font-size: 18px;
+  line-height: 1.6;
+
+  a {
+    color: #3c4149;
+    text-decoration: underline;
+    text-decoration-color: #c9c8cc;
+    text-underline-offset: 3px;
+    transition: text-decoration-color 160ms ease, color 160ms ease;
+  }
+
+  a:hover {
+    color: #282a30;
+    text-decoration-color: #7070ff;
+  }
 `
-
-
 
 const Section = styled.section`
   width: calc(100% - 64px);
@@ -304,7 +341,8 @@ const ProjectCard = styled.article`
   border: 1px solid #e9e8ea;
   border-radius: 9px;
   background: #ffffff;
-  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 20px 60px rgba(40, 42, 48, 0.05);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 20px 60px rgba(40, 42, 48, 0.05);
   backdrop-filter: blur(18px) saturate(125%);
   transition: border-color 180ms ease, transform 180ms ease;
 
@@ -341,19 +379,39 @@ const ProjectVisual = styled.div`
   backdrop-filter: blur(14px) saturate(120%);
 
   &.blue {
-    background: radial-gradient(circle at 72% 44%, rgba(112, 112, 255, 0.1), transparent 40%), #f4f2f4;
+    background: radial-gradient(
+        circle at 72% 44%,
+        rgba(112, 112, 255, 0.1),
+        transparent 40%
+      ),
+      #f4f2f4;
   }
 
   &.violet {
-    background: radial-gradient(circle at 30% 45%, rgba(112, 112, 255, 0.1), transparent 42%), #f4f2f4;
+    background: radial-gradient(
+        circle at 30% 45%,
+        rgba(112, 112, 255, 0.1),
+        transparent 42%
+      ),
+      #f4f2f4;
   }
 
   &.green {
-    background: radial-gradient(circle at 75% 40%, rgba(112, 112, 255, 0.1), transparent 42%), #f4f2f4;
+    background: radial-gradient(
+        circle at 75% 40%,
+        rgba(112, 112, 255, 0.1),
+        transparent 42%
+      ),
+      #f4f2f4;
   }
 
   &.orange {
-    background: radial-gradient(circle at 32% 40%, rgba(112, 112, 255, 0.1), transparent 42%), #f4f2f4;
+    background: radial-gradient(
+        circle at 32% 40%,
+        rgba(112, 112, 255, 0.1),
+        transparent 42%
+      ),
+      #f4f2f4;
   }
 `
 
@@ -383,13 +441,6 @@ const WindowTitle = styled.span`
   font-family: "SFMono-Regular", Consolas, monospace;
   font-size: 9px;
 `
-
-
-
-
-
-
-
 
 const ProjectBody = styled.div`
   padding: 21px 22px 23px;
