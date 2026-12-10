@@ -11,7 +11,7 @@ const projects = [
   },
   {
     name: "Cycle",
-    image: null,
+    image: "/projects/cycle.jpg",
     kind: "Founding Engineer · 2022 – 2024",
     description:
       "An all-in-one tool for product-centric teams. I built and led the engineering team from inception and owned delivery end to end.",
@@ -43,7 +43,7 @@ const projects = [
   },
   {
     name: "Fishtripr",
-    image: null,
+    image: "/projects/fishtripr.jpg",
     kind: "Trainee → Lead Front-end Developer · 2017 – 2019",
     description:
       "A marketplace for fishing trips worldwide, where I grew from trainee to lead front-end developer (Vue.js, Node.js, AWS).",
