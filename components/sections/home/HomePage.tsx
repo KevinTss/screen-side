@@ -67,10 +67,9 @@ const HomePage = () => (
           </span>
         </HeroTitle>
         <HeroIntro>
-          I help product folks shape better products. I&apos;m a{" "}
-          <a href="#now">Product Manager at Atlassian</a>, was a{" "}
-          <a href="#projects">founding engineer at Cycle</a>, and have been
-          building for the web for over ten years from Lyon.
+          I help product teams turn customer feedback into clear priorities, and
+          clear priorities into shipped products. From discovery and roadmaps to
+          hands-on engineering, from the first idea to launch.
         </HeroIntro>
       </HeroInner>
     </Hero>
